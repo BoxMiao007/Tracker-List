@@ -308,6 +308,7 @@ udp://tracker.004430.xyz:1337/announce
 udp://tracker.0x7c0.com:6969/announce
 udp://tracker.1h.is:1337/announce
 udp://tracker.23794.top:6969/announce
+udp://tracker.2550505.my:6969/announce
 udp://tracker.alaskantf.com:6969/announce
 udp://tracker.alt.cx:6969/announce
 udp://tracker.aruku.ovh:8081/announce
